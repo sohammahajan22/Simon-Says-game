@@ -141,7 +141,6 @@ function checkAns(idx) {
         reset();
     }
 }
-
 // User ke button click ko handle karega
 function btnPress(){
 
