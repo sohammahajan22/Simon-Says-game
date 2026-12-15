@@ -74,7 +74,6 @@ function userFlash(btn) {
 
     }, 250);
 }
-
 // Har level par game ko update karega aur naya random button choose karega
 function levelUp() {
 
