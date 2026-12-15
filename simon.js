@@ -160,7 +160,6 @@ function btnPress(){
     // Last clicked answer ko check karega
     checkAns(userSeq.length-1);
 }
-
 // Saare buttons ko select karega
 let allBtns = document.querySelectorAll(".btn");
 
