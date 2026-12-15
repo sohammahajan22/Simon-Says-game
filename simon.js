@@ -41,7 +41,6 @@ document.addEventListener("keypress", function (){
         levelUp();
     }
 });
-
 // Button ko thodi der ke liye flash (highlight) karne wala function
 function btnFlash(btn) {
 
